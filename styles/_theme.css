@@ -1,3 +1,94 @@
-/* Seaside is the default theme in markuxt — no color overrides needed.
- * This file is intentionally left empty. Customize _tokens.css for
- * spacing, typography, and radius adjustments. */
+/* Forest theme overrides — applied on top of markuxt's seaside defaults.
+ * Only variables that differ from seaside are listed here. */
+
+:root {
+  --color-primary: #14372c;
+  --color-primary-light: #1d5240;
+  --color-accent: #39c08f;
+  --color-accent-hover: #2fa276;
+  --color-secondary: #2f8f73;
+  --color-secondary-light: #66b89e;
+  --color-bg: #f4faf7;
+  --color-bg-alt: #ffffff;
+  --color-text: #10261d;
+  --color-text-muted: #5f766b;
+  --color-border: #d7e7df;
+
+  --surface-brand: #14372c;
+  --surface-brand-strong: #1d5240;
+  --page-grid-color: rgb(20 55 44 / 0.022);
+  --page-grid-color-strong: rgb(20 55 44 / 0.036);
+  --header-bg: rgb(244 250 247 / 0.88);
+  --header-bg-strong: rgb(255 255 255 / 0.95);
+  --header-shadow: 0 2px 20px rgb(20 55 44 / 0.1);
+  --nav-hover-bg: rgb(57 192 143 / 0.1);
+  --accent-soft: rgb(57 192 143 / 0.12);
+  --accent-shadow: 0 10px 20px -5px rgb(57 192 143 / 0.35);
+  --accent-shadow-soft: 0 4px 12px rgb(57 192 143 / 0.26);
+  --mermaid-node-bg: #e8f7f1;
+  --mermaid-node-border: #2f8f73;
+  --mermaid-node-text: #14372c;
+  --mermaid-line: #5f766b;
+}
+
+html[data-color-mode='dark'] {
+  --color-primary: #dff5ea;
+  --color-primary-light: #a7d8c4;
+  --color-accent: #55d6a4;
+  --color-accent-hover: #7ce2ba;
+  --color-secondary: #43b68d;
+  --color-secondary-light: #7bd1af;
+  --color-bg: #07140f;
+  --color-bg-alt: #0d1f18;
+  --color-text: #e6f4ec;
+  --color-text-muted: #97b3a7;
+  --color-border: #223c33;
+
+  --surface-brand: #133429;
+  --surface-brand-strong: #1d5240;
+  --page-grid-color: rgb(85 214 164 / 0.05);
+  --page-grid-color-strong: rgb(85 214 164 / 0.08);
+  --header-bg: rgb(7 20 15 / 0.8);
+  --header-bg-strong: rgb(13 31 24 / 0.92);
+  --header-shadow: 0 14px 40px rgb(0 0 0 / 0.24);
+  --nav-hover-bg: rgb(85 214 164 / 0.12);
+  --accent-soft: rgb(85 214 164 / 0.16);
+  --accent-shadow: 0 12px 24px -6px rgb(85 214 164 / 0.26);
+  --accent-shadow-soft: 0 4px 16px rgb(85 214 164 / 0.18);
+  --mermaid-node-bg: #11342a;
+  --mermaid-node-border: #43b68d;
+  --mermaid-node-text: #e6f4ec;
+  --mermaid-line: #97b3a7;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-color-mode='auto'] {
+    --color-primary: #dff5ea;
+    --color-primary-light: #a7d8c4;
+    --color-accent: #55d6a4;
+    --color-accent-hover: #7ce2ba;
+    --color-secondary: #43b68d;
+    --color-secondary-light: #7bd1af;
+    --color-bg: #07140f;
+    --color-bg-alt: #0d1f18;
+    --color-text: #e6f4ec;
+    --color-text-muted: #97b3a7;
+    --color-border: #223c33;
+
+    --surface-brand: #133429;
+    --surface-brand-strong: #1d5240;
+    --page-grid-color: rgb(85 214 164 / 0.05);
+    --page-grid-color-strong: rgb(85 214 164 / 0.08);
+    --header-bg: rgb(7 20 15 / 0.8);
+    --header-bg-strong: rgb(13 31 24 / 0.92);
+    --header-shadow: 0 14px 40px rgb(0 0 0 / 0.24);
+    --nav-hover-bg: rgb(85 214 164 / 0.12);
+    --accent-soft: rgb(85 214 164 / 0.16);
+    --accent-shadow: 0 12px 24px -6px rgb(85 214 164 / 0.26);
+    --accent-shadow-soft: 0 4px 16px rgb(85 214 164 / 0.18);
+    --mermaid-node-bg: #11342a;
+    --mermaid-node-border: #43b68d;
+    --mermaid-node-text: #e6f4ec;
+    --mermaid-line: #97b3a7;
+  }
+}
